@@ -1,0 +1,29 @@
+services:
+  caisse:
+    image: postgres:16
+    container_name: shopci_caisse
+    environment:
+      POSTGRES_USER: ${CAISSE_ADMIN_USER}
+      POSTGRES_PASSWORD: ${CAISSE_ADMIN_PASSWORD}
+      POSTGRES_DB: ${CAISSE_DB}
+    ports:
+      - "${CAISSE_PORT}:5432"
+    volumes:
+      - caisse_data:/var/lib/postgresql/data
+      - ./livraison_shopci/caisse:/docker-entrypoint-initdb.d:ro
+
+  entrepot:
+    image: postgres:16
+    container_name: shopci_entrepot
+    environment:
+      POSTGRES_USER: ${DWH_USER}
+      POSTGRES_PASSWORD: ${DWH_PASSWORD}
+      POSTGRES_DB: ${DWH_DB}
+    ports:
+      - "${DWH_PORT}:5432"
+    volumes:
+      - entrepot_data:/var/lib/postgresql/data
+
+volumes:
+  caisse_data:
+  entrepot_data:
