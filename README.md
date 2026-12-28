@@ -14,7 +14,7 @@ Pipeline de données qui centralise les ventes de trois canaux (site web, magasi
 ## Avancement
 
 - [x] Préparation du projet
-- [ ] Réception des sources
+- [x] Réception des sources
 - [ ] Exploration des données
 - [ ] Extract + Load
 - [ ] Transformation dbt
