@@ -1,0 +1,16 @@
+# Environnement virtuel Python
+venv/
+
+# Mots de passe et secrets
+.env
+
+# Fichiers temporaires de Python
+__pycache__/
+
+# Données livrées par ShopCI (jamais sur GitHub)
+data/
+
+# Fichiers générés par dbt
+dbt_shopci/target/
+dbt_shopci/logs/
+dbt_shopci/dbt_packages/
