@@ -14,3 +14,6 @@ data/
 dbt_shopci/target/
 dbt_shopci/logs/
 dbt_shopci/dbt_packages/
+
+# Livraison de ShopCI : contient des données et un mot de passe
+livraison_shopci/
